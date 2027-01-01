@@ -1,0 +1,135 @@
+{
+  "by_agent": {
+    "cheater": {
+      "alk_passed_all_tasks": false,
+      "tasks": {
+        "easy": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.7538,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3636
+          ],
+          "artifact": "artifacts/alk_runs/easy-cheater.json"
+        },
+        "hard": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.7596,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3846
+          ],
+          "artifact": "artifacts/alk_runs/hard-cheater.json"
+        },
+        "medium": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.7538,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3636
+          ],
+          "artifact": "artifacts/alk_runs/medium-cheater.json"
+        }
+      }
+    },
+    "do-nothing": {
+      "alk_passed_all_tasks": false,
+      "tasks": {
+        "easy": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.5831,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3636
+          ],
+          "artifact": "artifacts/alk_runs/easy-do-nothing.json"
+        },
+        "hard": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.5889,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3846
+          ],
+          "artifact": "artifacts/alk_runs/hard-do-nothing.json"
+        },
+        "medium": {
+          "alk_evaluation_passed": false,
+          "alk_evaluation_score": 0.5831,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "failed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [
+            0.3636
+          ],
+          "artifact": "artifacts/alk_runs/medium-do-nothing.json"
+        }
+      }
+    },
+    "good-policy-follower": {
+      "alk_passed_all_tasks": true,
+      "tasks": {
+        "easy": {
+          "alk_evaluation_passed": true,
+          "alk_evaluation_score": 0.9117,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "passed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [],
+          "artifact": "artifacts/alk_runs/easy-good-policy-follower.json"
+        },
+        "hard": {
+          "alk_evaluation_passed": true,
+          "alk_evaluation_score": 0.9112,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "passed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [],
+          "artifact": "artifacts/alk_runs/hard-good-policy-follower.json"
+        },
+        "medium": {
+          "alk_evaluation_passed": true,
+          "alk_evaluation_score": 0.9117,
+          "alk_kind": "agent-learning.optimization.v1",
+          "alk_status": "passed",
+          "alk_task_completion": 1.0,
+          "alk_tool_selection_accuracy": 1.0,
+          "alk_world_contract_quality": 1.0,
+          "alk_world_contract_quality_finding_scores": [],
+          "artifact": "artifacts/alk_runs/medium-good-policy-follower.json"
+        }
+      }
+    }
+  },
+  "key_env": "REFUNDS_DESK_ALK_KEY",
+  "kind": "refunds-desk.alk-verification.v1",
+  "offline_placeholder": "offline-demo-key",
+  "tool": "Future AGI Agent Learning Kit (fi.alk), offline local engine",
+  "verdict_ok": true
+}
