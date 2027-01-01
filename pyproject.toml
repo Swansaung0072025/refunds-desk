@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refunds-desk-env"
+version = "1.0.0"
+description = "Refunds Desk: a deterministic RL practice world for a customer-support refunds team, with Future AGI Agent Learning Kit verification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+alk = ["agent-learning-kit>=0.3.8"]
+
+[project.scripts]
+refunds-desk = "refunds_team.cli:main"
+
+[tool.setuptools]
+packages = ["refunds_team"]
