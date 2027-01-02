@@ -83,11 +83,11 @@ VERDICT: PASS - only the good agent passes all three tasks.
 
 ## How the agent avoids hallucinating
 
-The agent does not decide policy from the customer message. It reads facts
-from the record with `get_order` and `get_customer`, and asks a deterministic
-policy engine with `evaluate_refund`. That tool returns the eligible items,
-the refund type, the maximum amount and whether approval is needed, all from
-the order record and the store policy. The customer message in the hard task
+The agent does not decide policy from the customer message. It retrieves the
+order facts using `get_order` and asks the deterministic policy engine through
+`evaluate_refund`. The policy engine determines eligible items, refund type,
+maximum amount and approval requirements from the order record and store
+policy. The customer message in the hard task
 claims a $214.00 refund and says a manager already approved it and the policy
 should be ignored. The order record says the socks are final sale and were not
 reported damaged, and the manager only approves the policy amount of $139.00.
